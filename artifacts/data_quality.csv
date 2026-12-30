@@ -1,0 +1,8 @@
+step,rows,revenue
+raw input,1067371,19287250.568
+removed: Dec 2010 overlap between sheets,22523,377488.45
+removed: exact duplicate line,11812,54228.42
+removed: non-product code,5800,-71865.369
+removed: zero or negative price,5964,0.0
+removed: missing Customer ID,227089,2568806.36
+clean output,794183,16358592.706999999
